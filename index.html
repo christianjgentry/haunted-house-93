@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Haunted House | Est. 1993</title>
+  <meta name="description" content="Enter if you dare. The most terrifying haunted house experience since 1993." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nosifer&family=Creepster&family=Abril+Fatface&family=Source+Sans+3:wght@300;400;600;700&family=VT323&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <!-- Atmospheric Overlays (injected by JS: grain, fog) -->
+  <div id="overlay-scanlines" class="overlay overlay--scanlines" aria-hidden="true"></div>
+  <div id="overlay-vignette" class="overlay overlay--vignette" aria-hidden="true"></div>
+
+  <!-- SVG Filters -->
+  <svg class="sr-only" aria-hidden="true">
+    <defs>
+      <filter id="grain-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" id="grain-turbulence" />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ========== SECTION 1: HERO ========== -->
+  <section id="hero" class="section section--hero">
+    <div class="vhs-rec" aria-hidden="true">
+      <span class="vhs-rec__dot"></span>
+      <span class="vhs-rec__text">REC</span>
+      <span class="vhs-rec__timecode">00:00:00</span>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title glitch-text" data-text="ENTER IF YOU DARE">
+        ENTER IF YOU DARE
+      </h1>
+      <p class="hero__subtitle">Est. 1993</p>
+      <p class="hero__tagline">Where nightmares come alive</p>
+    </div>
+
+    <div class="hero__scroll-indicator">
+      <span class="hero__scroll-text">Scroll down... if you dare</span>
+      <div class="hero__scroll-chevron">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+    </div>
+
+    <button class="audio-toggle" id="audio-toggle" aria-label="Toggle ambient audio">
+      <svg class="audio-toggle__icon audio-toggle__icon--off" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+      <svg class="audio-toggle__icon audio-toggle__icon--on" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      </svg>
+    </button>
+  </section>
+
+  <!-- ========== SECTION 2: THE HAUNTING BEGINS ========== -->
+  <section id="haunting" class="section section--haunting">
+    <div class="haunting__container">
+      <h2 class="section-heading">The Haunting Begins</h2>
+
+      <div class="skull-divider" aria-hidden="true">
+        <svg width="40" height="40" viewBox="0 0 100 100" fill="currentColor">
+          <path d="M50 5C28 5 10 23 10 45c0 15 8 27 20 33v12c0 3 2 5 5 5h30c3 0 5-2 5-5V78c12-6 20-18 20-33C90 23 72 5 50 5zm-15 45c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zm30 0c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zM50 70c-8 0-12-5-12-5s4 3 12 3 12-3 12-3-4 5-12 5z"/>
+        </svg>
+      </div>
+
+      <p class="haunting__text">
+        They say the house on <span class="text-glow">Elm Street</span> has been standing since before anyone can remember.
+        The locals whisper about it in hushed tones, their eyes darting nervously toward the decaying
+        Victorian silhouette that looms against the perpetual gray sky.
+      </p>
+
+      <div class="skull-divider" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 100 100" fill="currentColor">
+          <path d="M50 5C28 5 10 23 10 45c0 15 8 27 20 33v12c0 3 2 5 5 5h30c3 0 5-2 5-5V78c12-6 20-18 20-33C90 23 72 5 50 5zm-15 45c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zm30 0c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zM50 70c-8 0-12-5-12-5s4 3 12 3 12-3 12-3-4 5-12 5z"/>
+        </svg>
+      </div>
+
+      <p class="haunting__text">
+        In <span class="text-mono">October 1993</span>, a group of thrill-seekers decided to convert the abandoned
+        mansion into the most <span class="text-glow">terrifying haunted house</span> the town had ever seen.
+        They brought in fog machines, strobe lights, and actors in grotesque costumes.
+        But something was already waiting inside.
+      </p>
+
+      <div class="skull-divider" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 100 100" fill="currentColor">
+          <path d="M50 5C28 5 10 23 10 45c0 15 8 27 20 33v12c0 3 2 5 5 5h30c3 0 5-2 5-5V78c12-6 20-18 20-33C90 23 72 5 50 5zm-15 45c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zm30 0c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zM50 70c-8 0-12-5-12-5s4 3 12 3 12-3 12-3-4 5-12 5z"/>
+        </svg>
+      </div>
+
+      <p class="haunting__text">
+        The actors reported hearing <span class="text-glow">footsteps in empty rooms</span>.
+        Doors slammed shut on their own. The temperature would drop without warning,
+        and the fog machines seemed to have a mind of their own, filling corridors that
+        weren't even part of the attraction. Visitors loved it.
+        <span class="text-mono">They thought it was all part of the show.</span>
+      </p>
+
+      <div class="skull-divider" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 100 100" fill="currentColor">
+          <path d="M50 5C28 5 10 23 10 45c0 15 8 27 20 33v12c0 3 2 5 5 5h30c3 0 5-2 5-5V78c12-6 20-18 20-33C90 23 72 5 50 5zm-15 45c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zm30 0c-5 0-8-4-8-8s3-8 8-8 8 4 8 8-3 8-8 8zM50 70c-8 0-12-5-12-5s4 3 12 3 12-3 12-3-4 5-12 5z"/>
+        </svg>
+      </div>
+
+      <p class="haunting__text">
+        Now, thirty years later, <span class="text-glow">the house reopens its doors</span>.
+        The same rooms. The same corridors. The same darkness that breathes.
+        Six chambers of pure terror await those brave enough to enter.
+        <span class="text-blood">Not everyone makes it to the end.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: THE ROOMS ========== -->
+  <section id="rooms" class="section section--rooms">
+    <h2 class="section-heading">The Rooms</h2>
+    <p class="section-subheading">Six chambers. Six nightmares. One way out.</p>
+
+    <div class="rooms__grid">
+      <!-- ROOM I: The Bleeding Walls -->
+      <article class="room-card" data-theme="blood" style="--room-glow: #8b0000;">
+        <div class="room-card__scene" aria-hidden="true">
+          <div class="blood-wall"></div>
+          <div class="blood-drip-line" style="--drip-left: 15%; --drip-speed: 2.5s; --drip-delay: 0s;"></div>
+          <div class="blood-drip-line" style="--drip-left: 40%; --drip-speed: 3.2s; --drip-delay: 0.8s;"></div>
+          <div class="blood-drip-line" style="--drip-left: 65%; --drip-speed: 2.8s; --drip-delay: 1.5s;"></div>
+          <div class="blood-drip-line" style="--drip-left: 85%; --drip-speed: 3.5s; --drip-delay: 0.3s;"></div>
+          <div class="blood-handprint"></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__number">I</div>
+          <h3 class="room-card__title">The Bleeding Walls</h3>
+          <p class="room-card__desc">The wallpaper peels to reveal something wet and dark underneath. The walls pulse like a heartbeat. Don't touch them. Whatever you do, don't touch them.</p>
+          <div class="room-card__warning">WARNING: Extreme Gore</div>
+        </div>
+      </article>
+
+      <!-- ROOM II: The Static Room -->
+      <article class="room-card" data-theme="static" style="--room-glow: #e8e8e8;">
+        <div class="room-card__scene" aria-hidden="true">
+          <div class="static-bg"></div>
+          <div class="tv-set" style="--tv-left: 8%; --tv-top: 20%; --tv-size: 55px;">
+            <div class="tv-screen"></div>
+          </div>
+          <div class="tv-set" style="--tv-left: 38%; --tv-top: 10%; --tv-size: 65px;">
+            <div class="tv-screen"></div>
+            <div class="tv-face"></div>
+          </div>
+          <div class="tv-set" style="--tv-left: 70%; --tv-top: 25%; --tv-size: 50px;">
+            <div class="tv-screen"></div>
+          </div>
+          <div class="static-scanlines"></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__number">II</div>
+          <h3 class="room-card__title">The Static Room</h3>
+          <p class="room-card__desc">Dozens of vintage televisions line the walls, each displaying nothing but static. But if you stare long enough, you'll see faces forming in the noise. They see you too.</p>
+          <div class="room-card__warning">WARNING: Strobe Effects</div>
+        </div>
+      </article>
+
+      <!-- ROOM III: The Seance Chamber -->
+      <article class="room-card" data-theme="seance" style="--room-glow: #8b00ff;">
+        <div class="room-card__scene" aria-hidden="true">
+          <div class="seance-table"></div>
+          <div class="candle" style="--candle-left: 20%; --candle-delay: 0s;"></div>
+          <div class="candle" style="--candle-left: 35%; --candle-delay: 0.3s;"></div>
+          <div class="candle" style="--candle-left: 50%; --candle-delay: 0.7s;"></div>
+          <div class="candle" style="--candle-left: 65%; --candle-delay: 0.15s;"></div>
+          <div class="candle" style="--candle-left: 80%; --candle-delay: 0.5s;"></div>
+          <div class="spirit-orb"></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__number">III</div>
+          <h3 class="room-card__title">The Seance Chamber</h3>
+          <p class="room-card__desc">A circle of candles flickers around an antique table. The medium left years ago, but the connection was never closed. Something is still on the other side, and it wants to come through.</p>
+          <div class="room-card__warning">WARNING: Paranormal Activity</div>
+        </div>
+      </article>
+
+      <!-- ROOM IV: The Toxic Lab -->
+      <article class="room-card" data-theme="toxic" style="--room-glow: #00ff88;">
+        <div class="room-card__scene" aria-hidden="true">
+          <div class="vat" style="--vat-left: 12%; --vat-height: 75%;">
+            <div class="vat-liquid"></div>
+          </div>
+          <div class="vat" style="--vat-left: 42%; --vat-height: 85%;">
+            <div class="vat-liquid"></div>
+          </div>
+          <div class="vat" style="--vat-left: 72%; --vat-height: 70%;">
+            <div class="vat-liquid"></div>
+          </div>
+          <div class="bubble" style="--bubble-left: 18%; --bubble-speed: 2s; --bubble-delay: 0s; --bubble-size: 4px;"></div>
+          <div class="bubble" style="--bubble-left: 25%; --bubble-speed: 2.5s; --bubble-delay: 0.5s; --bubble-size: 3px;"></div>
+          <div class="bubble" style="--bubble-left: 48%; --bubble-speed: 1.8s; --bubble-delay: 0.3s; --bubble-size: 5px;"></div>
+          <div class="bubble" style="--bubble-left: 55%; --bubble-speed: 2.2s; --bubble-delay: 1s; --bubble-size: 3px;"></div>
+          <div class="bubble" style="--bubble-left: 78%; --bubble-speed: 2.8s; --bubble-delay: 0.7s; --bubble-size: 4px;"></div>
+          <div class="bubble" style="--bubble-left: 82%; --bubble-speed: 2s; --bubble-delay: 1.3s; --bubble-size: 3px;"></div>
+          <div class="toxic-smoke"></div>
+          <div class="biohazard-symbol"></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__number">IV</div>
+          <h3 class="room-card__title">The Toxic Lab</h3>
+          <p class="room-card__desc">Bubbling vats of luminescent green liquid cast an eerie glow. The experiments conducted here were never sanctioned. The results were never human.</p>
+          <div class="room-card__warning">WARNING: Biohazard</div>
+        </div>
+      </article>
+
+      <!-- ROOM V: The Jack-o'-Lantern Corridor -->
+      <article class="room-card" data-theme="pumpkin" style="--room-glow: #ff6600;">
+        <div class="room-card__scene" aria-hidden="true">
+          <div class="corridor">
+            <div class="corridor-wall corridor-wall--left"></div>
+            <div class="corridor-wall corridor-wall--right"></div>
+            <div class="corridor-floor"></div>
+            <div class="corridor-vanish"></div>
+          </div>
+          <div class="pumpkin" style="--pumpkin-left: 10%; --pumpkin-top: 55%; --pumpkin-size: 28px; --pumpkin-delay: 0s;"></div>
+          <div class="pumpkin" style="--pumpkin-left: 82%; --pumpkin-top: 50%; --pumpkin-size: 26px; --pumpkin-delay: 0.4s;"></div>
+          <div class="pumpkin" style="--pumpkin-left: 25%; --pumpkin-top: 35%; --pumpkin-size: 20px; --pumpkin-delay: 0.8s;"></div>
+          <div class="pumpkin" style="--pumpkin-left: 68%; --pumpkin-top: 38%; --pumpkin-size: 18px; --pumpkin-delay: 0.2s;"></div>
+          <div class="pumpkin" style="--pumpkin-left: 42%; --pumpkin-top: 22%; --pumpkin-size: 14px; --pumpkin-delay: 0.6s;"></div>
+          <div class="pumpkin" style="--pumpkin-left: 55%; --pumpkin-top: 18%; --pumpkin-size: 12px; --pumpkin-delay: 1s;"></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__number">V</div>
+          <h3 class="room-card__title">The Jack-o'-Lantern Corridor</h3>
+          <p class="room-card__desc">Hundreds of carved pumpkins line a narrow passage, their flickering faces twisting into impossible expressions. The deeper you go, the narrower it gets. The faces start to look familiar.</p>
+          <div class="room-card__warning">WARNING: Claustrophobia</div>
+        </div>
+      </article>
+
+      <!-- ROOM VI: The Final Corridor -->
+      <article class="room-card" data-theme="dark" style="--room-glow: #ff4400;">
+        <div class="room-card__scene" aria-hidden="true">
+          <div class="dark-wall dark-wall--left"></div>
+          <div class="dark-wall dark-wall--right"></div>
+          <div class="dark-bulb"></div>
+          <div class="dark-eyes"></div>
+          <div class="dark-breath"></div>
+        </div>
+        <div class="room-card__body">
+          <div class="room-card__number">VI</div>
+          <h3 class="room-card__title">The Final Corridor</h3>
+          <p class="room-card__desc">Complete darkness. A single flickering bulb at the far end. The distance seems to change with every step. You can hear breathing that isn't yours. This is where most people run.</p>
+          <div class="room-card__warning">WARNING: Total Darkness</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: GALLERY OF TERRORS ========== -->
+  <section id="gallery" class="section section--gallery">
+    <h2 class="section-heading">Gallery of Terrors</h2>
+    <p class="section-subheading">Captured moments from inside the house</p>
+
+    <div class="gallery__grid">
+      <div class="gallery-item gallery-item--tall">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #1a0000, #3d0000, #1a0000)"></div>
+        <p class="gallery-item__caption">Room I - The walls remember</p>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #0a0a1a, #1a1a3a, #0a0a1a)"></div>
+        <p class="gallery-item__caption">The hallway, 2:13 AM</p>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #001a0a, #003a1a, #001a0a)"></div>
+        <p class="gallery-item__caption">Lab specimen #47</p>
+      </div>
+      <div class="gallery-item gallery-item--wide">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #1a0a00, #3a1a00, #1a0a00)"></div>
+        <p class="gallery-item__caption">The corridor stretches forever</p>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #0d001a, #1a0033, #0d001a)"></div>
+        <p class="gallery-item__caption">Seance aftermath</p>
+      </div>
+      <div class="gallery-item gallery-item--tall">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #0a0a0a, #1a1a1a, #0a0a0a)"></div>
+        <p class="gallery-item__caption">Last photo on recovered camera</p>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #1a1000, #332200, #1a1000)"></div>
+        <p class="gallery-item__caption">The pumpkin king watches</p>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-item__image" style="--gradient: linear-gradient(135deg, #1a0000, #0a0a0a, #001a00)"></div>
+        <p class="gallery-item__caption">Do not adjust your screen</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: SURVIVOR TESTIMONIALS ========== -->
+  <section id="testimonials" class="section section--testimonials">
+    <h2 class="section-heading">Survivor Testimonials</h2>
+    <p class="section-subheading">From those who made it out</p>
+
+    <div class="testimonials__container">
+      <div class="testimonial-card">
+        <div class="testimonial-card__avatar">
+          <svg width="48" height="48" viewBox="0 0 100 100" fill="currentColor" opacity="0.6">
+            <ellipse cx="50" cy="35" rx="25" ry="30"/>
+            <ellipse cx="50" cy="90" rx="35" ry="25"/>
+            <circle cx="40" cy="30" r="5" fill="#0a0a0a"/>
+            <circle cx="60" cy="30" r="5" fill="#0a0a0a"/>
+            <ellipse cx="50" cy="45" rx="8" ry="12" fill="#0a0a0a"/>
+          </svg>
+        </div>
+        <blockquote class="testimonial-card__quote typewriter-text">
+          "I thought the bleeding walls were just paint and a pump system. Then I realized the walls were warm. I haven't slept right since October '93."
+        </blockquote>
+        <cite class="testimonial-card__cite">
+          <span class="testimonial-card__name">Marcus T.</span>
+          <span class="testimonial-card__date">10.31.1993</span>
+        </cite>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__avatar">
+          <svg width="48" height="48" viewBox="0 0 100 100" fill="currentColor" opacity="0.6">
+            <ellipse cx="50" cy="35" rx="25" ry="30"/>
+            <ellipse cx="50" cy="90" rx="35" ry="25"/>
+            <circle cx="40" cy="30" r="5" fill="#0a0a0a"/>
+            <circle cx="60" cy="30" r="5" fill="#0a0a0a"/>
+            <ellipse cx="50" cy="45" rx="8" ry="12" fill="#0a0a0a"/>
+          </svg>
+        </div>
+        <blockquote class="testimonial-card__quote typewriter-text">
+          "My group went in as six. We came out as five. Security said we entered as five. I still have the photo with all six of us at the entrance."
+        </blockquote>
+        <cite class="testimonial-card__cite">
+          <span class="testimonial-card__name">Sarah K.</span>
+          <span class="testimonial-card__date">10.28.1995</span>
+        </cite>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__avatar">
+          <svg width="48" height="48" viewBox="0 0 100 100" fill="currentColor" opacity="0.6">
+            <ellipse cx="50" cy="35" rx="25" ry="30"/>
+            <ellipse cx="50" cy="90" rx="35" ry="25"/>
+            <circle cx="40" cy="30" r="5" fill="#0a0a0a"/>
+            <circle cx="60" cy="30" r="5" fill="#0a0a0a"/>
+            <ellipse cx="50" cy="45" rx="8" ry="12" fill="#0a0a0a"/>
+          </svg>
+        </div>
+        <blockquote class="testimonial-card__quote typewriter-text">
+          "I worked there as an actor for three seasons. Room IV was my post. I quit the night I found footprints in the dust of a room no one had entered in weeks. They weren't human footprints."
+        </blockquote>
+        <cite class="testimonial-card__cite">
+          <span class="testimonial-card__name">David R.</span>
+          <span class="testimonial-card__date">11.02.1997</span>
+        </cite>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-card__avatar">
+          <svg width="48" height="48" viewBox="0 0 100 100" fill="currentColor" opacity="0.6">
+            <ellipse cx="50" cy="35" rx="25" ry="30"/>
+            <ellipse cx="50" cy="90" rx="35" ry="25"/>
+            <circle cx="40" cy="30" r="5" fill="#0a0a0a"/>
+            <circle cx="60" cy="30" r="5" fill="#0a0a0a"/>
+            <ellipse cx="50" cy="45" rx="8" ry="12" fill="#0a0a0a"/>
+          </svg>
+        </div>
+        <blockquote class="testimonial-card__quote typewriter-text">
+          "10/10 would NOT recommend. The static room gave my boyfriend a nosebleed and I swear the pumpkins were following us with their eyes. We ran. Literally ran. Best worst night of my life."
+        </blockquote>
+        <cite class="testimonial-card__cite">
+          <span class="testimonial-card__name">Jenny M.</span>
+          <span class="testimonial-card__date">10.30.1999</span>
+        </cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: THE FINAL DOOR ========== -->
+  <section id="final-door" class="section section--final-door">
+    <h2 class="section-heading">The Final Door</h2>
+    <p class="final-door__dare">Do you dare to enter?</p>
+
+    <div class="door-container">
+      <div class="door" id="the-door">
+        <div class="door__frame">
+          <div class="door__left">
+            <div class="door__panel"></div>
+            <div class="door__panel"></div>
+          </div>
+          <div class="door__right">
+            <div class="door__panel"></div>
+            <div class="door__panel"></div>
+          </div>
+          <div class="door__handle"></div>
+          <div class="door__glow"></div>
+        </div>
+      </div>
+      <div class="door__reveal" id="door-reveal">
+        <p class="door__reveal-text">SEE YOU IN OCTOBER</p>
+        <p class="door__reveal-sub">The house remembers everyone who enters.</p>
+      </div>
+    </div>
+
+    <button class="cta-button" id="open-door">
+      <span class="cta-button__text">OPEN THE DOOR</span>
+    </button>
+  </section>
+
+  <!-- ========== SECTION 7: FOOTER ========== -->
+  <footer id="footer" class="section section--footer">
+    <div class="footer__cobweb footer__cobweb--left" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.3">
+        <path d="M0 0 Q100 50 200 0"/>
+        <path d="M0 0 Q50 100 0 200"/>
+        <path d="M0 0 Q100 100 200 200"/>
+        <path d="M0 0 Q75 25 150 50"/>
+        <path d="M0 0 Q25 75 50 150"/>
+        <path d="M0 0 Q100 75 150 200"/>
+        <path d="M0 0 Q75 100 200 150"/>
+        <path d="M50 0 Q50 50 0 50" />
+        <path d="M100 0 Q75 75 0 100" />
+        <path d="M150 0 Q100 75 0 150" />
+        <path d="M200 0 Q125 75 0 200" />
+      </svg>
+    </div>
+
+    <div class="footer__content">
+      <p class="footer__title">The Haunted House</p>
+      <p class="footer__year">&copy; 1993 &mdash; Present</p>
+      <p class="footer__address">666 Elm Street, Shadowvale</p>
+      <p class="footer__warning">Enter at your own risk. Management is not responsible for psychological trauma, missing persons, or encounters with the unexplained.</p>
+    </div>
+
+    <div class="footer__cobweb footer__cobweb--right" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.3">
+        <path d="M200 0 Q100 50 0 0"/>
+        <path d="M200 0 Q150 100 200 200"/>
+        <path d="M200 0 Q100 100 0 200"/>
+        <path d="M200 0 Q125 25 50 50"/>
+        <path d="M200 0 Q175 75 150 150"/>
+        <path d="M200 0 Q100 75 50 200"/>
+        <path d="M200 0 Q125 100 0 150"/>
+        <path d="M150 0 Q150 50 200 50" />
+        <path d="M100 0 Q125 75 200 100" />
+        <path d="M50 0 Q100 75 200 150" />
+        <path d="M0 0 Q75 75 200 200" />
+      </svg>
+    </div>
+  </footer>
+
+  <!-- Canvas for cursor trail -->
+  <canvas id="cursor-canvas" aria-hidden="true"></canvas>
+
+  <!-- Lightning flash overlay -->
+  <div id="lightning-flash" class="overlay overlay--lightning" aria-hidden="true"></div>
+
+  <!-- Reduce effects toggle -->
+  <button class="effects-toggle" id="effects-toggle" aria-label="Reduce visual effects">
+    <span class="effects-toggle__text">Reduce Effects</span>
+  </button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

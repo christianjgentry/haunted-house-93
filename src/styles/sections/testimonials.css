@@ -1,0 +1,103 @@
+/* === SURVIVOR TESTIMONIALS === */
+.section--testimonials {
+  padding-top: var(--space-5xl);
+  padding-bottom: var(--space-5xl);
+  max-width: var(--max-width-narrow);
+  margin: 0 auto;
+  position: relative;
+}
+
+.testimonials__container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* === TESTIMONIAL CARD === */
+.testimonial-card {
+  background: var(--color-surface);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-left: 3px solid var(--color-blood);
+  padding: var(--space-2xl);
+  position: relative;
+
+  /* Scroll animation */
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.testimonial-card.revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity var(--duration-slow) var(--ease-haunted),
+              transform var(--duration-slow) var(--ease-haunted);
+}
+
+.testimonial-card__avatar {
+  color: var(--color-secondary);
+  margin-bottom: var(--space-lg);
+}
+
+.testimonial-card__quote {
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: rgba(232, 232, 232, 0.85);
+  font-style: italic;
+  margin-bottom: var(--space-lg);
+  position: relative;
+  padding-left: var(--space-lg);
+  border-left: none;
+}
+
+.testimonial-card__quote::before {
+  content: '\201C';
+  position: absolute;
+  left: -10px;
+  top: -20px;
+  font-family: var(--font-subheading);
+  font-size: 4rem;
+  color: var(--color-blood);
+  opacity: 0.3;
+  line-height: 1;
+}
+
+/* Typewriter effect */
+.typewriter-text {
+  overflow: hidden;
+}
+
+.typewriter-text.typing {
+  border-right: 2px solid var(--color-accent);
+  animation: cursor-blink 0.7s steps(1) infinite;
+}
+
+@keyframes cursor-blink {
+  0%, 100% { border-color: var(--color-accent); }
+  50% { border-color: transparent; }
+}
+
+.testimonial-card__cite {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-style: normal;
+}
+
+.testimonial-card__name {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  color: var(--color-primary);
+}
+
+.testimonial-card__date {
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  color: var(--color-muted);
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    padding: var(--space-xl);
+  }
+}

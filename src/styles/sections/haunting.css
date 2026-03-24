@@ -1,0 +1,27 @@
+/* === THE HAUNTING BEGINS === */
+.section--haunting {
+  padding-top: var(--space-5xl);
+  padding-bottom: var(--space-5xl);
+  position: relative;
+}
+
+.haunting__container {
+  max-width: var(--max-width-narrow);
+  margin: 0 auto;
+}
+
+.haunting__text {
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  line-height: 1.8;
+  color: var(--color-text);
+  opacity: 0;
+  transform: translateY(30px);
+  margin-bottom: var(--space-md);
+}
+
+.haunting__text.revealed {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity var(--duration-slow) var(--ease-haunted),
+              transform var(--duration-slow) var(--ease-haunted);
+}

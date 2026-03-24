@@ -1,0 +1,209 @@
+/* === THE FINAL DOOR === */
+.section--final-door {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: var(--space-4xl) var(--space-xl);
+  position: relative;
+}
+
+.final-door__dare {
+  font-family: var(--font-subheading);
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: var(--color-muted);
+  margin-bottom: var(--space-3xl);
+  text-align: center;
+}
+
+/* === DOOR === */
+.door-container {
+  position: relative;
+  width: 220px;
+  height: 360px;
+  margin-bottom: var(--space-3xl);
+}
+
+.door {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.door__frame {
+  width: 100%;
+  height: 100%;
+  border: 4px solid #2a2a2a;
+  border-radius: 8px 8px 0 0;
+  background: #111;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    inset 0 0 30px rgba(0, 0, 0, 0.8),
+    0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.door__left,
+.door__right {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background: #151515;
+  transition: transform 1.2s var(--ease-haunted);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: var(--space-xl) var(--space-md);
+}
+
+.door__left {
+  left: 0;
+  border-right: 1px solid #222;
+  transform-origin: left center;
+}
+
+.door__right {
+  right: 0;
+  border-left: 1px solid #222;
+  transform-origin: right center;
+}
+
+.door__panel {
+  width: 80%;
+  height: 35%;
+  margin: 0 auto;
+  border: 2px solid #222;
+  border-radius: 2px;
+  background: #0d0d0d;
+}
+
+.door__handle {
+  position: absolute;
+  right: calc(50% - 22px);
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #3a3a3a;
+  border: 2px solid #444;
+  z-index: 2;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Glow from the crack */
+.door__glow {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  width: 2px;
+  height: 90%;
+  transform: translateX(-50%);
+  background: var(--color-primary);
+  opacity: 0;
+  filter: blur(3px);
+  animation: door-glow-pulse 3s ease-in-out infinite;
+  z-index: 1;
+}
+
+@keyframes door-glow-pulse {
+  0%, 100% { opacity: 0.2; filter: blur(3px); }
+  50% { opacity: 0.5; filter: blur(6px); }
+}
+
+/* Door opened state */
+.door.opened .door__left {
+  transform: perspective(600px) rotateY(-85deg);
+}
+
+.door.opened .door__right {
+  transform: perspective(600px) rotateY(85deg);
+}
+
+.door.opened .door__handle {
+  opacity: 0;
+}
+
+.door.opened .door__glow {
+  opacity: 0;
+}
+
+/* Reveal behind door */
+.door__reveal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.8s 0.6s var(--ease-haunted);
+  z-index: 0;
+}
+
+.door.opened ~ .door__reveal,
+.door-container.opened .door__reveal {
+  opacity: 1;
+}
+
+.door__reveal-text {
+  font-family: var(--font-display);
+  font-size: clamp(0.8rem, 2.5vw, 1.2rem);
+  color: var(--color-primary);
+  text-shadow: var(--glow-primary);
+  margin-bottom: var(--space-md);
+  text-align: center;
+}
+
+.door__reveal-sub {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  text-align: center;
+}
+
+/* === CTA BUTTON === */
+.cta-button {
+  position: relative;
+  padding: var(--space-lg) var(--space-3xl);
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  color: var(--color-primary);
+  letter-spacing: 0.15em;
+  border: 2px solid var(--color-primary);
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all var(--duration-normal) var(--ease-haunted);
+  animation: cta-glow-pulse 2s ease-in-out infinite;
+}
+
+.cta-button:hover {
+  background: rgba(255, 68, 0, 0.1);
+  box-shadow: var(--glow-primary);
+  text-shadow: var(--glow-primary);
+}
+
+.cta-button:active {
+  transform: scale(0.97);
+}
+
+@keyframes cta-glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(255, 68, 0, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 15px rgba(255, 68, 0, 0.4),
+                0 0 30px rgba(255, 68, 0, 0.15);
+  }
+}
+
+.cta-button.hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+}

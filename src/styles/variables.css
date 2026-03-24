@@ -1,0 +1,79 @@
+:root {
+  /* === COLORS === */
+  --color-void: #0a0a0a;
+  --color-surface: #1a1a1a;
+  --color-surface-hover: #222222;
+  --color-primary: #ff4400;
+  --color-secondary: #8b00ff;
+  --color-accent: #00ff88;
+  --color-warning: #ff6600;
+  --color-blood: #8b0000;
+  --color-text: #e8e8e8;
+  --color-muted: #666666;
+  --color-fog: rgba(200, 200, 220, 0.03);
+
+  /* Glow variants */
+  --glow-primary: 0 0 10px rgba(255, 68, 0, 0.5), 0 0 20px rgba(255, 68, 0, 0.3), 0 0 40px rgba(255, 68, 0, 0.15);
+  --glow-secondary: 0 0 10px rgba(139, 0, 255, 0.5), 0 0 20px rgba(139, 0, 255, 0.3), 0 0 40px rgba(139, 0, 255, 0.15);
+  --glow-accent: 0 0 10px rgba(0, 255, 136, 0.5), 0 0 20px rgba(0, 255, 136, 0.3), 0 0 40px rgba(0, 255, 136, 0.15);
+  --glow-warning: 0 0 10px rgba(255, 102, 0, 0.5), 0 0 20px rgba(255, 102, 0, 0.3), 0 0 40px rgba(255, 102, 0, 0.15);
+  --glow-blood: 0 0 10px rgba(139, 0, 0, 0.5), 0 0 20px rgba(139, 0, 0, 0.3), 0 0 40px rgba(139, 0, 0, 0.15);
+
+  /* === TYPOGRAPHY === */
+  --font-display: 'Nosifer', cursive;
+  --font-heading: 'Creepster', cursive;
+  --font-subheading: 'Abril Fatface', serif;
+  --font-body: 'Source Sans 3', sans-serif;
+  --font-mono: 'VT323', monospace;
+
+  /* Font sizes */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.5rem;
+
+  /* === SPACING === */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+
+  /* === ANIMATION === */
+  --ease-haunted: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-glitch: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 600ms;
+  --duration-crawl: 1200ms;
+
+  /* === OVERLAYS === */
+  --scanline-opacity: 0.04;
+  --grain-opacity: 0.05;
+  --vignette-opacity: 0.8;
+  --fog-opacity: 0.04;
+
+  /* === LAYOUT === */
+  --max-width: 1200px;
+  --max-width-narrow: 700px;
+
+  /* === Z-INDEX === */
+  --z-content: 1;
+  --z-cards: 5;
+  --z-fog: 10;
+  --z-scanlines: 20;
+  --z-grain: 21;
+  --z-vignette: 22;
+  --z-lightning: 50;
+  --z-cursor: 60;
+  --z-ui: 100;
+}
